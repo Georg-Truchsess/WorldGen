@@ -36,9 +36,9 @@ int CurrentYear = 1;
 uint8_t chance;
 uint16_t NumberofRiverTiles = 0;
    TileMap map; 
-   NameGenerator NameGen;
    CharacterManager CharacterManager(map);
    CharacterManager.Gen = gen;
+   NameGenerator NameGen;
    NameGen.Gen = gen;
    
 
@@ -119,6 +119,8 @@ for(int i = 0; i < map.TileID.size()-1; i++)
    map.TileHash = map.HashRuntimeStrings(map.TileType);
 
    map.CalculateFertility();
+
+   
 
    CharacterManager.GenerateInitialCharacters(50, NameGen);
 

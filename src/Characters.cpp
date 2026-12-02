@@ -20,17 +20,26 @@ for(int i = 0; i < NumOfCharacters-1; i++)
 
 uint CharacterManager::DetermineLocation()
 {
+    bool IsLand = false;
     uint Location;
 
-std::uniform_int_distribution<uint> DeterminedTile(0,map.TileID.size()-1);
+    while(!IsLand)
+    {
+        std::uniform_int_distribution<uint> DeterminedTile(0,map.TileID.size()-1);
 
 Location = DeterminedTile(Gen);
 
-if(map.TileHash[5] == map.River || map.TileHash[5] == map.Ocean)
+
+if(map.TileHash[Location] == map.River || map.TileHash[Location] == map.Ocean)
 {
-   Location = DetermineLocation();
    
+   
+   IsLand = true;
 }
+
+    }
+    
+
 
     return Location;
 
