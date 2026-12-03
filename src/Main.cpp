@@ -122,13 +122,13 @@ for(int i = 0; i < map.TileID.size()-1; i++)
 
    
 
-   CharacterManager.GenerateInitialCharacters(50, NameGen);
+   CharacterManager.GenerateInitialCharacters(50, 25, NameGen);
 
  int index = 0;
    for(const auto& item : CharacterManager.CharacterGivenName)
    {
    
-    std::cout << item <<  " " << CharacterManager.CharacterSurname[index] << "\n";
+    std::cout << item <<  " " << CharacterManager.CharacterSurname[index] << " " << CharacterManager.CurrentLocation[index] << "\n";
     index++;
    }
 

@@ -34,7 +34,7 @@ std::vector<uint16_t> CharacterAge{};
 std::vector<uint16_t> CharacterBirthSeason{};
 std::vector<char> CharacterGender{};
 
-void GenerateInitialCharacters(int NumOfCharacters, NameGenerator NameGenerator);
+void GenerateInitialCharacters(int NumOfCharacters, int InitialAge, NameGenerator NameGenerator);
 
 uint DetermineLocation();
 

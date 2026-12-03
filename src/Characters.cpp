@@ -1,6 +1,6 @@
 #include "Characters.h"
 
-void CharacterManager::GenerateInitialCharacters(int NumOfCharacters, NameGenerator NameGenerator)
+void CharacterManager::GenerateInitialCharacters(int NumOfCharacters, int InitialAge, NameGenerator NameGenerator)
 {
     
 CharacterGivenName.resize(50);
@@ -14,6 +14,7 @@ for(int i = 0; i < NumOfCharacters-1; i++)
     CharacterGivenName[i] = Name;
     CharacterSurname[i] = Surname;
     CurrentLocation[i] = Location;
+    CharacterAge[i] = InitialAge;
 
 }
 }
@@ -32,7 +33,6 @@ Location = DeterminedTile(Gen);
 
 if(map.TileHash[Location] == map.River || map.TileHash[Location] == map.Ocean)
 {
-   
    
    IsLand = true;
 }
