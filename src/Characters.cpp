@@ -6,11 +6,12 @@ void CharacterManager::GenerateInitialCharacters(int NumOfCharacters, int Initia
 CharacterGivenName.resize(50);
 CharacterSurname.resize(50);
 CurrentLocation.resize(50);
+CharacterAge.resize(50);
 for(int i = 0; i < NumOfCharacters-1; i++)
 {
     std::string Name = NameGenerator.GenerateName();
     std::string Surname = NameGenerator.DetermineSurname();
-    uint Location = DetermineLocation();
+    uint Location = DetermineInitialLocation();
     CharacterGivenName[i] = Name;
     CharacterSurname[i] = Surname;
     CurrentLocation[i] = Location;
@@ -19,7 +20,7 @@ for(int i = 0; i < NumOfCharacters-1; i++)
 }
 }
 
-uint CharacterManager::DetermineLocation()
+uint CharacterManager::DetermineInitialLocation()
 {
     bool IsLand = false;
     uint Location;
@@ -43,5 +44,34 @@ if(map.TileHash[Location] == map.River || map.TileHash[Location] == map.Ocean)
 
     return Location;
 
+
+}
+
+uint64_t CharacterManager::FoundCity(int Location)
+{
+    
+
+    
+   // uint Location = CurrentLocation[];
+
+    if(map.TilePopulation[Location] >= 1000 && map.TileHash[Location] != map.City)
+    {
+        if(map.TileHash[Location] != map.River && map.TileHash[Location] != map.Ocean)
+        {
+            return map.City;
+        }
+        else
+        {
+            return map.TileHash[Location];
+        }
+
+    }
+    else{
+        return map.TileHash[Location];
+    }
+}
+
+void CharacterManager::ConstructStructure()
+{
 
 }

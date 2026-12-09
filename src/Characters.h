@@ -36,7 +36,11 @@ std::vector<char> CharacterGender{};
 
 void GenerateInitialCharacters(int NumOfCharacters, int InitialAge, NameGenerator NameGenerator);
 
-uint DetermineLocation();
+uint DetermineInitialLocation();
+
+uint64_t FoundCity(int Location);
+
+void ConstructStructure();
 
 
 

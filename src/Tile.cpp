@@ -363,6 +363,13 @@ void TileMap::RenderBiome(uint16_t Index, SDL_Rect* T, SDL_Texture* ASCII)
 
             break;
 
+            case City:
+
+            T -> x = 285;
+            T -> y = 60;
+            T -> w = 295;
+            T -> h = 68;
+            break;
         }        
         
         

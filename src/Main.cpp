@@ -132,6 +132,7 @@ for(int i = 0; i < map.TileID.size()-1; i++)
     index++;
    }
 
+    map.TileHash[1000] = CharacterManager.FoundCity(1000);
     
    //History and actua simulation loop
     int CurrentSeason = 0;

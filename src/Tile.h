@@ -50,6 +50,10 @@ static constexpr uint64_t BorealRainforest = FNV1A::hash64(BorealRainforestTile)
 
 static constexpr std::string_view TundraTile = "Tundra";
 static constexpr uint64_t Tundra = FNV1A::hash64(TundraTile);
+
+static constexpr std::string_view CityTile = "City";
+static constexpr uint64_t City = FNV1A::hash64(CityTile);
+
 SDL_Rect Tile;
 int Width;
 int Height;
