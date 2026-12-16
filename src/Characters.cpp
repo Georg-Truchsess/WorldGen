@@ -7,15 +7,19 @@ CharacterGivenName.resize(50);
 CharacterSurname.resize(50);
 CurrentLocation.resize(50);
 CharacterAge.resize(50);
+CharacterCongenitalTrait.resize(50);
 for(int i = 0; i < NumOfCharacters-1; i++)
 {
     std::string Name = NameGenerator.GenerateName();
     std::string Surname = NameGenerator.DetermineSurname();
     uint Location = DetermineInitialLocation();
+    std::string CongenitalTrait = DetermineCongenitalTrait(i);
     CharacterGivenName[i] = Name;
     CharacterSurname[i] = Surname;
     CurrentLocation[i] = Location;
     CharacterAge[i] = InitialAge;
+    CharacterCongenitalTrait[i] = CongenitalTrait;
+
 
 }
 }
@@ -43,6 +47,17 @@ if(map.TileHash[Location] == map.River || map.TileHash[Location] == map.Ocean)
 
 
     return Location;
+
+
+}
+
+std::string CharacterManager::DetermineCongenitalTrait(uint ID)
+{
+    std::uniform_int_distribution<int> ChosenTrait(0, sizeof(CongenitalTraits));
+    int index = ChosenTrait(Gen);
+    std::string Trait = CongenitalTraits[index];
+    
+     return Trait;
 
 
 }

@@ -128,7 +128,7 @@ for(int i = 0; i < map.TileID.size()-1; i++)
    for(const auto& item : CharacterManager.CharacterGivenName)
    {
    
-    std::cout << item <<  " " << CharacterManager.CharacterSurname[index] << " " << CharacterManager.CurrentLocation[index] << "\n";
+    std::cout << item <<  " " << CharacterManager.CharacterSurname[index] << " " << CharacterManager.CurrentLocation[index] << " " << CharacterManager.CharacterCongenitalTrait[index] << "\n";
     index++;
    }
 
