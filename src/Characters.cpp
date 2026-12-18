@@ -3,11 +3,11 @@
 void CharacterManager::GenerateInitialCharacters(int NumOfCharacters, int InitialAge, NameGenerator NameGenerator)
 {
     
-CharacterGivenName.resize(50);
-CharacterSurname.resize(50);
-CurrentLocation.resize(50);
-CharacterAge.resize(50);
-CharacterCongenitalTrait.resize(50);
+CharacterGivenName.resize(NumOfCharacters);
+CharacterSurname.resize(NumOfCharacters);
+CurrentLocation.resize(NumOfCharacters);
+CharacterAge.resize(NumOfCharacters);
+CharacterCongenitalTrait.resize(NumOfCharacters);
 for(int i = 0; i < NumOfCharacters-1; i++)
 {
     std::string Name = NameGenerator.GenerateName();
@@ -53,10 +53,10 @@ if(map.TileHash[Location] == map.River || map.TileHash[Location] == map.Ocean)
 
 std::string CharacterManager::DetermineCongenitalTrait(uint ID)
 {
-    std::uniform_int_distribution<int> ChosenTrait(0, sizeof(CongenitalTraits));
+    std::uniform_int_distribution<int> ChosenTrait(0, std::size(CongenitalTraits)-1);
     int index = ChosenTrait(Gen);
     std::string Trait = CongenitalTraits[index];
-    
+
      return Trait;
 
 

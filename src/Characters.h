@@ -14,7 +14,7 @@ struct CharacterManager
     TileMap& map;
 
     CharacterManager(TileMap& map) : map(map){}
-std::string CongenitalTraits[12] = {"Tall", "Short", "Attractive", "Ugly", "Strong", "Weak", "Intelligent", "Dumb", "Schizophrenic", "Focused", "Inattentive", "Psychopath"};
+std::string CongenitalTraits[12] = {"Tall", "Short", "Attractive", "Ugly", "Strong", "Weak", "Intelligent", "Dumb", "Schizophrenic", "Focused", "Inattentive", "Demented"};
 std::vector<std::string> CharacterGivenName{};
 std::vector<uint64_t> CharacterGivenHash{};
 
