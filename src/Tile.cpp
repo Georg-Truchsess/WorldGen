@@ -221,40 +221,8 @@ void TileMap::DrawMap(SDL_Texture* ASCII, SDL_Renderer* render, SDL_Rect* target
     
 void TileMap::RenderBiome(uint16_t Index, SDL_Rect* T, SDL_Texture* ASCII)
     {
-        /*
-        if(TileHeight[Index] >= 15 && TileHash[Index] != River)
-            
-        {
-            T -> x = 15;
-
-            T -> y = 6;
-
-            T -> w = 10;
-
-            T -> h = 15;
-        }
-        else if(TileHash[Index] == River)
-        {
-            T -> x = 25;
-
-            T -> y = 6;
-
-            T -> w = 10;
-            
-            T -> h = 15;
-
-        }
-        else
-        {
-            T -> x = 0;
-
-            T -> y = 0;
-
-            T -> w = 1;
-
-            T -> h = 1;
-        }
-        */
+        
+    
         
           switch(TileHash[Index])
         {
